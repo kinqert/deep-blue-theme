@@ -1,0 +1,58 @@
+{
+  "name": "deep-blue-theme",
+  "displayName": "Deep Blue Dark Theme",
+  "description": "A clean and minimal dark blue theme for VS Code. Deep Blue delivers a consistent UI, smooth contrast and a distraction-free coding experience. Includes Flat and Night variants.",
+  "version": "0.1.0",
+  "publisher": "adreani",
+  "icon": "icons/DeepBlueIcon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "dark theme",
+    "vscode dark theme",
+    "blue theme",
+    "dark blue",
+    "deep blue",
+    "minimal",
+    "clean",
+    "developer",
+    "night theme",
+    "flat theme",
+    "coding",
+    "editor theme",
+    "ui theme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kinqert/deep-blue-theme"
+  },
+  "license": "MIT",
+  "galleryBanner": {
+    "color": "#0d1115",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Deep Blue",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deep-blue.json"
+      },
+      {
+        "label": "Deep Blue Flat",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deep-blue-flat.json"
+      },
+      {
+        "label": "Deep Blue Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deep-blue-night.json"
+      }
+    ]
+  }
+}
